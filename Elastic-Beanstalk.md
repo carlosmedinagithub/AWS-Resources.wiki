@@ -7,7 +7,7 @@ Let's walk through the detailed steps for setting up and deploying your Express 
 
 The EB CLI (Elastic Beanstalk Command Line Interface) is a tool that helps manage your Elastic Beanstalk applications.
 You can install it using Python's package manager, pip. Open your command line (CMD, Terminal, etc.) and run:
-bash
-Copy code
+
 **pip install awsebcli**
+
 Ensure you have Python installed on your machine before running this command.
