@@ -10,4 +10,3 @@ You can install it using Python's package manager, pip. Open your command line (
 
 **pip install awsebcli**
 
-Ensure you have Python installed on your machine before running this command.
