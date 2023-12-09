@@ -23,7 +23,7 @@ make sure to install same version as react app had
 
 ## Getting backend files to the ec2 instance using github
 
-# Running Server indefinitely and Stopping it
+# Running/Stopping the server indefinitely
 ## Running the Server indefinitely
 (1) Open a PuTTY session and connect to your EC2 instance.
 (2) Install screen (if not already installed)
