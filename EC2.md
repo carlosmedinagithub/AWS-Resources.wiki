@@ -25,8 +25,8 @@ make sure to install same version as react app had
 insert instructions here
 
 
-# Running/Stopping the server indefinitely
-## Running the Server indefinitely
+# Running/stopping the server indefinitely
+## Making the server run indefinitely
 (1) Open a PuTTY session and connect to your EC2 instance.
 (2) Install screen (if not already installed)
 
