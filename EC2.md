@@ -22,7 +22,7 @@ make sure to install same version as react app had
 
 
 # Getting backend files to the ec2 instance using github
-
+insert instructions here
 
 
 # Running/Stopping the server indefinitely
