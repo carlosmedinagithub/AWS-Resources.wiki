@@ -21,7 +21,9 @@ then do node -v to check version
 make sure to install same version as react app had
 
 
-## Getting backend files to the ec2 instance using github
+# Getting backend files to the ec2 instance using github
+
+
 
 # Running/Stopping the server indefinitely
 ## Running the Server indefinitely
