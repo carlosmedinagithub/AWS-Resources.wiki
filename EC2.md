@@ -22,3 +22,38 @@ make sure to install same version as react app had
 
 
 ## Getting backend files to the ec2 instance using github
+
+# Running Server indefinitely and Stopping it
+## Running the Server indefinitely
+(1) Open a PuTTY session and connect to your EC2 instance.
+(2) Install screen (if not already installed)
+
+For Amazon Linux or similar Red Hat-based system, use yum to install screen.
+>sudo yum install screen
+
+(3) Start a new screen session
+
+>screen
+
+(4) Run the server
+Go to your servers directory, and start your server
+
+>npm run dev
+
+This should start your server as it normally does.
+
+(5) Detach from the screen session
+To detach from the screen session and leave your server running in the background, press Ctrl-A followed by D. 
+
+(6) Close PuTTY
+You can now safely close PuTTY. Your server will keep running in the background.
+
+## Reconnecting to the server (when needed):
+When you want to check on your server or shut it down, log back into your EC2 instance using 
+PuTTY, and reattach to the screen session by typing:
+
+>screen -r
+If there are multiple screen sessions, you can list them with screen -ls and reattach to a specific one using its ID with screen -r [session ID].
+
+Stopping the Server:
+Once reattached to the screen session, you can stop your server using your usual method (likely Ctrl+C).
