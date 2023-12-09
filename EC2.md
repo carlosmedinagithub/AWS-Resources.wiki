@@ -56,7 +56,11 @@ PuTTY, and reattach to the screen session by typing:
 
 >screen -r
 
-If there are multiple screen sessions, you can list them with screen -ls and reattach to a specific one using its ID with screen -r [session ID].
+If there are multiple screen sessions, you can list them with 
+>screen -ls
+ 
+To reattach to a specific screen using its ID use 
+>screen -r [session ID].
 
 Stopping the Server:
 Once reattached to the screen session, you can stop your server using your usual method (likely Ctrl+C).
