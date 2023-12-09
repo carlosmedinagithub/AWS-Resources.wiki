@@ -55,6 +55,7 @@ When you want to check on your server or shut it down, log back into your EC2 in
 PuTTY, and reattach to the screen session by typing:
 
 >screen -r
+
 If there are multiple screen sessions, you can list them with screen -ls and reattach to a specific one using its ID with screen -r [session ID].
 
 Stopping the Server:
