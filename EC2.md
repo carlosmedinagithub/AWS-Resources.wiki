@@ -1,4 +1,4 @@
-## Connecting to putty
+# Connecting to putty
 In Host Name(or ip address) go to aws website ec2 instance networking tab to find ip and enter it
 
 Go to ssh->auth->credentials and upload your ppk file
