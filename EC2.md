@@ -5,7 +5,7 @@ Go to ssh->auth->credentials and upload your ppk file
 
 once connected you will be asked for the name in this case its ec2-user
 
-## Install node on ec2 instance
+# Install node on ec2 instance
 youu must install nvm first by:
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
 
