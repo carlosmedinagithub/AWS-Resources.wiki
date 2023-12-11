@@ -1,7 +1,7 @@
 # Step 1: Create a Dockerfile
 1. Navigate to Your program Directory
 2. Create a Dockerfile
-* Open a text editor and create a new file named Dockerfile (no extension) in this directory.
+* * Open a text editor and create a new file named Dockerfile (no extension) in this directory.
 
 Your Dockerfile should look something like this:
 
