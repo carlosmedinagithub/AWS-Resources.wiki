@@ -20,6 +20,6 @@ EXPOSE 80                                              # Make port 80 available 
 CMD ["python", "parent.py"]                            # Run parent.py when the container launches
 ```
 
-2. Create a Dockerfile(continued)
+2. Create a Dockerfile continued...
     * Modify the RUN pip install line to include all your Python dependencies. 
     * If you don’t have a requirements.txt file, you need to create one listing all your Python packages.
