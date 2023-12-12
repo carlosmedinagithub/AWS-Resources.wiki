@@ -36,8 +36,8 @@ pip freeze > requirements.txt
 ```
 
 3. Build and test the Docker file
-    * Build the Docker Image
-    Navigate to the directory containing the Dockerfile and run:
+Build the Docker Image
+Navigate to the directory containing the Dockerfile and run:
 
 ```bash
 docker build -t your-app-name .
