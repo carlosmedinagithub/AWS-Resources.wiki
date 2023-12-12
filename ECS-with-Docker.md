@@ -43,12 +43,11 @@ pip freeze > requirements.txt
 docker build -t your-app-name .
 ```
 
-    * Run the Docker Container Locally (for testing):
+Run the Docker Container Locally (for testing):
 
 ```bash
 docker run your-app-name
 ```
-
-    This step is to ensure everything works as expected in the Docker environment.
+This step is to ensure everything works as expected in the Docker environment.
 
 4. Prepare for aws
