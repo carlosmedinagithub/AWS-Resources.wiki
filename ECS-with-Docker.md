@@ -28,7 +28,7 @@ CMD ["python", "parent.py"]
 
 2. Create a Dockerfile continued...
     * Create a virtual environment and pip install all the dependencies that your project needs.
-    * activate the virtual environment and after that run the following code to create a requirments.txt file
+    * activate the virtual environment and after that run the following code to create a requirements.txt file
 ```
 pip freeze > requirements.txt
 ```
