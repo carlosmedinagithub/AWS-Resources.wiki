@@ -20,11 +20,11 @@ COPY . .
 # Install any needed packages specified in requirements.txt
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Make port 80 available to the world outside this container
+# Make port 80 available ONLY if you need make it available to the world outside this container
 EXPOSE 80
 
 # Run parent.py when the container launches
-CMD ["python", "parent.py"]
+CMD ["python", "your-script.py"]
 ```
 
 2. Create a Dockerfile continued...
@@ -48,6 +48,21 @@ Run the Docker Container Locally (for testing):
 ```bash
 docker run your-app-name
 ```
+
+If your program is communicating through ports do the following to test:
+
+```bash
+docker run -p 2020:2020 your-app-name
+```
+
 This step is to ensure everything works as expected in the Docker environment.
+
+If docker is consuming too much memory and you want to abort do ```wsl --shutdown```
+
+If you need to check running dockers that have not closed do ```docker ps -a ```
+
+and to stop do ```docker rm docker-id```
+
+And to delete do ```docker rmi app-name:latest```
 
 4. Prepare for aws
