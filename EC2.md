@@ -9,7 +9,8 @@ once connected you will be asked for the name in this case its ec2-user
 (1) SSH into your instance
 
 (2) Update the Package Database:
->sudo yum update -y
+
+```bash sudo yum update -y```
 
 (3) Install Docker:
 >sudo yum install docker -y
