@@ -10,23 +10,35 @@ once connected you will be asked for the name in this case its ec2-user
 
 (2) Update the Package Database:
 
-```bash sudo yum update -y```
+```bash
+sudo yum update -y
+```
 
 (3) Install Docker:
->sudo yum install docker -y
+```bash
+sudo yum install docker -y
+```
 
 (4) Start the Docker Service:
->sudo service docker start
+```bash
+sudo service docker start
+```
 
-# Direct Transfer Your Docker Image to EC2 Instance
+# Direct Transfer a Docker Image to EC2 Instance
 (1) Save the Docker Image Locally:
->docker save my-image > my-image.tar
+```bash
+docker save my-image > my-image.tar
+```
 
 (2) Transfer the image:
->"C:\path\to\pscp.exe" -i /path/to/your-key.ppk my-image.tar ec2-user@your-instance-public-dns or ip:/home/ec2-user/
+```bash
+"C:\path\to\pscp.exe" -i /path/to/your-key.ppk my-image.tar ec2-user@your-instance-public-dns or ip:/home/ec2-user/
+```
 
 (3) Load the Docker Image on Your EC2 Instance:
->sudo docker load < my-image.tar
+```bash
+sudo docker load < my-image.tar
+```
 
 # Install node on ec2 instance
 you must install nvm first by:
